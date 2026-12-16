@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Debian PampaTIG Live USB</title>
+  <meta name="description"
+    content="Un sistema Linux portátil en un pendrive para seguir estudiando cuando tu computadora falla.">
+
+  <!-- Fuente Roboto (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&display=swap" rel="stylesheet">
+
+  <!-- Iconos Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+  <header class="panel">
+    <div class="wrap">
+      <a class="brand" href="#inicio" aria-label="Debian PampaTIG, inicio">
+        <img src="./img/logoCalden.svg" alt="Logo de PampaTIG: un árbol de caldén dentro de un círculo" aria-hidden="true">
+        PampaTIG
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false"
+        aria-controls="menu-principal">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <nav id="menu-principal" aria-label="Principal">
+        <a href="#que-es">¿Qué es?</a>
+        <a href="#para-que">¿Para qué sirve?</a>
+        <a href="#como-usar">Cómo usarlo</a>
+        <a href="#descarga">Descarga</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- Portada -->
+    <div class="hero">
+      <div class="wrap">
+        <div>
+          <h1>Tu computadora puede fallar. Tus ganas de estudiar, no.</h1>
+          <p class="lead">Debian PampaTIG Live USB convierte un pendrive en una computadora lista para estudiar.
+            Conectalo, iniciá el sistema y
+            accedé a un escritorio Linux completo, sin modificar ni borrar lo que ya tenés instalado.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="https://sourceforge.net/projects/pampatig/" target="_blank" rel="noopener">
+              <i class="fa-solid fa-download"></i> Descargar
+            </a>
+            <a class="btn btn-ghost" href="https://gist.github.com/pampatig" target="_blank" rel="noopener">
+              <i class="fa-brands fa-github"></i> Guías y notas
+            </a>
+          </div>
+        </div>
+        <div class="hero-logo">
+          <img src="./img/logoCalden.svg" alt="Logo de PampaTIG: un árbol de caldén dentro de un círculo">
+        </div>
+      </div>
+    </div>
+
+    <!-- Qué es -->
+    <section id="que-es">
+      <div class="wrap">
+        <h2><i class="fa-solid fa-circle-question"></i> ¿Qué es?</h2>
+        <p class="intro">Imaginá un “sistema operativo de bolsillo”. Es lo que hace funcionar una computadora (como
+          Windows), pero guardado en un pendrive. PampaTIG es uno de esos sistemas, basado en Debian GNU/Linux y pensado
+          para estudiantes de la Tecnicatura en Informática de Gestión de la Universidad Nacional de La Pampa.</p>
+        <div class="grid">
+          <div class="card">
+            <i class="fa-brands fa-linux"></i>
+            <h3>Basado en Debian</h3>
+            <p>Usa Debian 13 «trixie», una de las distribuciones libres más estables y respetadas del mundo.</p>
+          </div>
+          <div class="card">
+            <i class="fa-solid fa-feather-pointed"></i>
+            <h3>Escritorio liviano</h3>
+            <p>Incluye LXQt, un escritorio pensado para usar pocos recursos y funcionar bien en equipos modestos.</p>
+          </div>
+          <div class="card">
+            <i class="fa-brands fa-usb"></i>
+            <h3>Portátil</h3>
+            <p>Se ejecuta desde un pendrive. No hace falta instalarlo en el disco de la computadora.</p>
+          </div>
+          <div class="card">
+            <i class="fa-solid fa-floppy-disk"></i>
+            <h3>Guarda tus archivos</h3>
+            <p>Con persistencia, tus documentos y ajustes siguen ahí después de apagar y volver a encender.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Para qué sirve -->
+    <section id="para-que" class="band">
+      <div class="wrap">
+        <h2><i class="fa-solid fa-life-ring"></i> ¿Para qué sirve?</h2>
+        <p class="intro">Cursar a distancia depende de que tu computadora funcione. A veces el equipo está bien, pero el
+          sistema se rompe, se llena de virus o una configuración te impide entrar al campus. PampaTIG te da un plan B.
+        </p>
+        <div class="grid">
+          <div class="card">
+            <i class="fa-solid fa-laptop-medical"></i>
+            <h3>Ante fallas del sistema</h3>
+            <p>Si Windows no arranca o se rompió una configuración, podés iniciar PampaTIG y seguir trabajando.</p>
+          </div>
+          <div class="card">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <h3>Herramientas de la carrera</h3>
+            <p>Reúne programas vinculados con las materias: ofimática, programación, desarrollo web, bases de datos,
+              redes, matemática, diseño, multimedia y videoconferencia.</p>
+          </div>
+          <div class="card">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>Seguridad básica</h3>
+            <p>Viene con medidas simples de protección y sin software innecesario.</p>
+          </div>
+          <div class="card">
+            <i class="fa-solid fa-lock-open"></i>
+            <h3>Software libre</h3>
+            <p>Se puede estudiar, modificar y compartir. Es una forma de aportar a la inclusión digital.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cómo usarlo -->
+    <section id="como-usar">
+      <div class="wrap">
+        <h2><i class="fa-solid fa-list-check"></i> Cómo usarlo</h2>
+        <p class="intro">Es un proyecto en desarrollo y los pasos pueden cambiar. La idea general es esta:</p>
+        <ol class="steps">
+          <li><strong>Descargá la imagen</strong> (archivo ISO) desde SourceForge.</li>
+          <li><strong>Prepará un pendrive</strong> con Ventoy o Rufus, y activá la persistencia si querés guardar tus
+            archivos.</li>
+          <li><strong>Reiniciá la computadora</strong> y elegí arrancar desde el USB (en general con una tecla como F12,
+            F9 o Esc al encender).</li>
+          <li><strong>Entrá al escritorio</strong> y abrí el campus, tus apuntes y tus programas.</li>
+        </ol>
+        <p style="height:1.5rem"></p>
+        <div class="notice">
+          <p><i class="fa-solid fa-triangle-exclamation"></i> <strong>Importante:</strong> PampaTIG no repara
+            computadoras ni funciona en todos los equipos. Necesita que el hardware esté sano, que permita arrancar
+            desde USB y, para el campus, que tengas conexión a Internet. La persistencia no reemplaza las copias de
+            seguridad: guardá siempre tus trabajos importantes en otro lugar.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Descarga -->
+    <section id="descarga" class="band download">
+      <div class="wrap">
+        <h2><i class="fa-solid fa-cloud-arrow-down"></i> Descarga</h2>
+        <p class="intro">La imagen del sistema y sus versiones se publican en SourceForge. Las guías y notas técnicas
+          están en GitHub Gist.</p>
+        <div class="btn-row">
+          <a class="btn btn-download" href="https://sourceforge.net/projects/pampatig/" target="_blank" rel="noopener">
+            <i class="fa-solid fa-download"></i> Descargar en SourceForge
+          </a>
+          <a class="btn btn-outline" href="https://gist.github.com/pampatig" target="_blank" rel="noopener">
+            <i class="fa-brands fa-github"></i> Ver guías en GitHub Gist
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto">
+      <div class="wrap">
+        <h2><i class="fa-solid fa-envelope"></i> Contacto</h2>
+        <p class="intro">¿Probaste PampaTIG, encontraste un problema o tenés una idea? Escribinos.</p>
+        <a class="btn btn-primary" href="mailto:pampatiglinux@gmail.com">
+          <i class="fa-solid fa-envelope"></i> pampatiglinux@gmail.com
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Debian PampaTIG Live USB · Proyecto de Trabajo Final Integrador, Tecnicatura en Informática de Gestión.</p>
+      <p>
+        <a href="https://sourceforge.net/projects/pampatig/" target="_blank" rel="noopener"><i
+            class="fa-solid fa-download"></i> SourceForge</a>
+        &nbsp;
+        <a href="https://gist.github.com/pampatig" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i>
+          Gist</a>
+        &nbsp;
+        <a href="mailto:pampatiglinux@gmail.com"><i class="fa-solid fa-envelope"></i> Correo</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="./js/menu.js"></script>
+
+</body>
+
+</html>
